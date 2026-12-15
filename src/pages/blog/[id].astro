@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Navresto from '../../components/navresto.astro';
+import Footer from '../../components/footer.astro';
 
 import { getCollection, render } from 'astro:content';
 
@@ -26,6 +27,8 @@ const { Content } = await render(post);
         </div>
     </article>
   </div>
+
+  <Footer></Footer>
 </Layout>
 
 <style>
@@ -43,6 +46,7 @@ const { Content } = await render(post);
     background-color: #000000;
     padding-left: 4em; padding-right: 4em;
     filter: drop-shadow(0 0 30px #ff0000);
+    border-radius: 0 0 1em 1em;
   }
 
   .titulo {

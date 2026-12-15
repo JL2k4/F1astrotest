@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navresto from '../components/navresto.astro';
+import Noticiahero from '../components/noticiahero.astro';
+import Noticiarecientec2 from '../components/noticiarecientec2.astro'
+---
+
+<Layout>
+    <Navresto></Navresto>
+  <div class="fondogradiente">
+    <article class="post">
+        <h1>Sobre esta pagina.</h1>
+
+        <p>Esta pagina ha sido creada para probar Astro 7 y sus funcionalidades, como las <spacer></spacer> 
+            <a href="https://docs.astro.build/en/guides/content-collections/">Content Collections</a> que permite
+            el uso directo de contenido Markdown para uso en el contexto de blog, y el renderizado de markdown a HTML,
+            Utilizando una schema de Zod en TypeScript y el loader glob() para crear una collecion de contenido y luego
+            filtrarla de diferentes maneras, como con JavaScript .sort() tomando 2 posts de la coleccion y restando
+            los tiempos de publicacion, asi hasta organizar la coleccion, 
+            con los resultados positivos terminando de mas recientes y los
+            negativos como antiguos. 
+            <br>
+            <br>
+            El algoritmo es utilizado con las <a href="/F1astrotest/">noticias recientes y antiguas</a>, que se mantienen actualizadas basadas en los
+            nuevos posts añadidos. cada archivo de markdown debe seguir el schema en su Frontmatter, 
+            incluyendo imagenes de cover, titulos, descripcion del articulo, fecha de publicacion y categoria.
+            <br>
+            <br>
+            Para crear la pagina he utilizado HTML y CSS vanilla y Astro, sin extensiones de JS extra. VSCode como editor de texto.
+        </p>
+
+        <h2>Tiempo de producción</h2>
+        <p>La pagina fue creada a lo largo de 4 dias, empezando con la creacion de la content collection y 
+            comprendiendo un poco mas sobre el funcionamiento de Zod y TypeScript, que fue lo que tomo un poco mas de 
+            tiempo. 
+            El desarollo termina con el estilizado y la adaptacion para hacer la pagina responsiva atraves de media queries para dispositivos mobiles. 
+        </p>
+
+        <h2>Transparencia sobre IA:</h2>
+        <p>
+            La IA en este sitio ha sido usada para crear una plantilla de estilos para el renderizado de MD a HTML. 
+            otro caso donde ha sido usada fue para popular los archivos markdown con contenido de prueba de manera rapida y 
+            probar la pagina con varias entradas de blog y para vincular los perfiles de liquipedia a cada respectivo 
+            piloto. Haciendo uso como una herramienta de automatizacion.
+        </p>
+
+        <h3></h3>        
+    </article>
+  </div>
+
+</Layout>
+
+<style>
+  .fondogradiente{
+    background: linear-gradient(#cd0000, #000000);
+  }
+
+  .post {
+    display: flex;
+    flex-direction: column;
+    max-width: 60%;
+    margin-inline: auto;
+    padding-block: 2rem;
+    text-align: justify;
+    background-color: #000000;
+    padding-left: 4em; padding-right: 4em;
+    filter: drop-shadow(0 0 30px #ff0000);
+    border-radius: 0 0 1em 1em;
+  }
+  
+  p{
+    font-size: 1.3em
+  }
+</style>
