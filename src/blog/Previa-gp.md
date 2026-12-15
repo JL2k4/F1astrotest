@@ -10,19 +10,19 @@ La Fórmula 1 aterriza este fin de semana —del **27 al 29 de noviembre**— en
 ![Horarios del GP de Qatar de F1 2026 y cómo verlo: ¡adiós madrugones!](https://cdn-1.motorsport.com/images/amp/6DGqG9JY/s1000/lando-norris-mclaren-oscar-pia.webp)
 A diferencia de ediciones anteriores, Qatar regresa en 2026 al **formato tradicional de fin de semana** (sin carrera al sprint). Sin embargo, la exigencia sobre las gomas en sus curvas rápidas enlazadas vuelve a condicionar toda la estrategia:  **Pirelli ha impuesto un límite máximo de 27 vueltas por juego de neumáticos**, lo que obligará a todos los equipos a realizar al menos dos paradas en una carrera pactada a **57 giros**.
 
----------
+
 
 ### Los cuatro grandes focos del fin de semana
 
 -   **Ferrari, al borde de la implosión:** El toque de la vuelta 38 en Las Vegas entre Charles Leclerc y Lewis Hamilton —que acabó con el británico trompeando y el monegasco sancionado con diez segundos— dinamitó la tregua interna en Maranello. Frédéric Vasseur llega a Losail bajo la lupa de la cúpula directiva y obligado a imponer reglas estrictas para evitar otro episodio de fuego amigo.
 ![Lewis Hamilton pide que Ferrari F1 intervenga tras su toque con Charles  Leclerc en Las Vegas: "No es una carrera entre nosotros"](https://hips.hearstapps.com/hmg-prod/images/9ab3861a-8a35-431a-8fbd-de938656ca35.jpeg?crop=0.560xw:0.839xh;0.192xw,0.130xh&resize=1200:*)
-    
+
 -   **Verstappen vs. Russell, capítulo II en Losail:** Tras el enganchón en los libres de Nevada, el cruce de insultos y el golpe de "karma" con el accidente de Russell a dos vueltas del final, ambos se reencuentran en un trazado donde ya saltaron chispas en el pasado. Max Verstappen defiende una renta de **40 puntos** (304 frente a 264) para blindar el subcampeonato.
     ![Qatar GP: Max Verstappen 'lost all respect' for George Russell - ESPN](https://a.espncdn.com/photo/2024/1201/r1422263_1296x729_16-9.jpg)
-    
+
 -   **El examen de Aston Martin:** Después de sufrir un calvario en las rectas de Las Vegas —donde Fernando Alonso cedió más de 33 km/h de velocidad punta por las limitaciones del motor Honda—, el equipo de Mike Krack confía en que las curvas rápidas y las temperaturas más altas de Losail permitan brillar al chasis del AMR26. Alonso volverá a ceder su asiento al estadounidense **Jak Crawford** en los Libres 1 del viernes.
     ![Aston Martin entiende la frustración de Alonso: "Hay que permitir  comentarios donde se ventile"](https://objetos-xlk.estaticos-marca.com/uploads/2024/12/09/17331632970068.jpeg)
-    
+
 -   **Alpine consolida su salto:** Sextos en el Mundial con 87 puntos (tras sumar 14 unidades en Las Vegas con Gasly quinto y Colapinto sexto), los de Flavio Briatore apuran sus opciones de dar caza a Racing Bulls mientras preparan su ambicioso plan para quedarse a dos o tres décimas de McLaren en 2027.
 ![BWT Alpine F1 Team and the Venetian Resort Las Vegas Extend Partnership as  2024 Formula One Season Heats Up - Site media global de Alpine](https://media.alpinecars.com/wp-content/uploads/2024/05/e28fd88335bdd2c73e829cbdbdaf423e-l.jpg.webp)
 

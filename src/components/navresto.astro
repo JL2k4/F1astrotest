@@ -1,7 +1,7 @@
 <section class="barra-nav-hero">
 	<a href="/blogact1/"><h1 class="logof1box">F1 BOX</h1></a>
-	<a href="/blogact1/carreras"><div class="boton-nav">Carreras</div></a>
-	<a href="/blogact1/pilotos"><div class="boton-nav">Pilotos</div></a>
+	<a href="/blogact1/carreras" class="boton-nav"><div >Carreras</div></a>
+	<a href="/blogact1/pilotos" class="boton-nav"><div >Pilotos</div></a>
 </section>
 
 
@@ -26,6 +26,8 @@
 
 	.barra-nav-hero {
 		display: flex;
+		position: sticky;
+		top: 0px;
 		flex-direction: row;
 		z-index: 999;
 		align-content: center;
@@ -35,23 +37,8 @@
 		border-style: solid;
 		border-color: #0e0f1a;
 		border-bottom-color: #141424;
-		margin-bottom: 1em;
+		background-color: #000;	
 	}
-
-	
-	@media screen and (width <= 900px) {
-		.barra-nav-hero {
-			flex-direction: column;
-			gap: 1em;
-			border-style: solid;
-			border-color: #0e0f1a;
-			border-bottom-color: #141424;
-  	}
-
-		.boton-nav {
-			justify-content: center;
-		}
-}
 
 	.boton-nav {
 		display: flex;
@@ -63,4 +50,22 @@
 		text-align: center;
 	}
 
+	@media screen and (max-width: 1000px) {
+		.barra-nav-hero {
+			flex-direction: column;
+			gap: 1em;
+			border-style: none none solid none;
+			border-color: #0e0f1a;
+			border-bottom-color: #141424;
+  	}
+
+		.boton-nav {
+			display: none;
+		}
+
+		.logof1box {
+		justify-self: center;
+		align-self: center;
+		}
+}
 </style>
