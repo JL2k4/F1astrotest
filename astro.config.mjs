@@ -3,6 +3,6 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://GB2K9.github.io',
-    base: '/blogact1'
+    site: 'https://JL2k4.github.io',
+    base: '/F1astrotest',
 })
